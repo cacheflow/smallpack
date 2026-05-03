@@ -13,7 +13,7 @@
     "terser": "^4.4.0",
     "typescript": "^3.6.3",
     "uglify-js": "^3.6.9",
-    "uuid": "^3.3.3"
+    "uuid": "^14.0.0"
   },
   "scripts": {
     "bundle": "ts-node src/index.ts | node"
